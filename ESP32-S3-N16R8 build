@@ -1,0 +1,9 @@
+Module Pin-ESP32-23 PinBus / 
+Notes1.3" ST7789 TFT (7-pin, 240×240)
+VCC - 3V3 3.3V power 
+GND - GND Common ground 
+SCL (SCK) - GPIO 12SPI Clock (SPI_MODE3)
+SDA (MOSI) - GPIO 11SPI Data
+RES (RST) - GPIO 6 Display reset
+DC - GPIO 7 Data /Command select
+BLK - GPIO 8 Backlight (HIGH = on)
